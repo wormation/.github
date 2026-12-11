@@ -1,5 +1,10 @@
 # Wormation
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-no-claim-dark.svg">
+  <img src="./assets/logo-no-claim-light.svg" alt="Wormation logo" width="320" height="160">
+</picture>
+
 **Draw the flow. Run it yourself.**
 
 Wormation is an open-source, self-hosted platform for workflow automation. Connect services on a visual canvas, test each step, and run your workflows on your own infrastructure.
