@@ -1,12 +1,12 @@
-# Rustmation
+# Wormation
 
 **Draw the flow. Run it yourself.**
 
-Rustmation is an open-source, self-hosted platform for workflow automation. Connect services on a visual canvas, test each step, and run your workflows on your own infrastructure.
+Wormation is an open-source, self-hosted platform for workflow automation. Connect services on a visual canvas, test each step, and run your workflows on your own infrastructure.
 
-[Website](https://rustmation.com/) · [Quick start](https://docs.rustmation.com/rustmation/latest/quick-start.html) · [Documentation](https://docs.rustmation.com/) · [Source code](https://github.com/rustmation/rustmation)
+[Website](https://wormation.com/) · [Quick start](https://docs.wormation.com/wormation/latest/quick-start.html) · [Documentation](https://docs.wormation.com/) · [Source code](https://github.com/wormation/wormation)
 
-[![Rustmation’s visual workflow editor showing an order-routing flow that branches into priority and standard fulfillment](https://rustmation.com/assets/workflow-editor.webp)](https://rustmation.com/#workflow)
+[![Wormation’s visual workflow editor showing an order-routing flow that branches into priority and standard fulfillment](https://wormation.com/assets/workflow-editor.webp)](https://wormation.com/#workflow)
 
 ## What you can do
 
@@ -17,4 +17,4 @@ Rustmation is an open-source, self-hosted platform for workflow automation. Conn
 
 ## Get involved
 
-Report bugs and suggest improvements in [GitHub Issues](https://github.com/rustmation/rustmation/issues). The source code is available under the [MIT License](https://github.com/rustmation/rustmation/blob/main/LICENSE).
+Report bugs and suggest improvements in [GitHub Issues](https://github.com/wormation/wormation/issues). The source code is available under the [MIT License](https://github.com/wormation/wormation/blob/main/LICENSE).
